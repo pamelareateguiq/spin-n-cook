@@ -1,4 +1,4 @@
-const CACHE = "spin-cook-v2";
+const CACHE = "spin-cook-v3";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", e => {
